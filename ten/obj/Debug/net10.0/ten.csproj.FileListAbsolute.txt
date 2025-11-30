@@ -1,0 +1,14 @@
+C:\Advent\2015\ten\bin\Debug\net10.0\ten.exe
+C:\Advent\2015\ten\bin\Debug\net10.0\ten.deps.json
+C:\Advent\2015\ten\bin\Debug\net10.0\ten.runtimeconfig.json
+C:\Advent\2015\ten\bin\Debug\net10.0\ten.dll
+C:\Advent\2015\ten\bin\Debug\net10.0\ten.pdb
+C:\Advent\2015\ten\obj\Debug\net10.0\ten.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\ten\obj\Debug\net10.0\ten.AssemblyInfoInputs.cache
+C:\Advent\2015\ten\obj\Debug\net10.0\ten.AssemblyInfo.cs
+C:\Advent\2015\ten\obj\Debug\net10.0\ten.csproj.CoreCompileInputs.cache
+C:\Advent\2015\ten\obj\Debug\net10.0\ten.dll
+C:\Advent\2015\ten\obj\Debug\net10.0\refint\ten.dll
+C:\Advent\2015\ten\obj\Debug\net10.0\ten.pdb
+C:\Advent\2015\ten\obj\Debug\net10.0\ten.genruntimeconfig.cache
+C:\Advent\2015\ten\obj\Debug\net10.0\ref\ten.dll

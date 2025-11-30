@@ -1,0 +1,14 @@
+C:\Advent\2015\two\bin\Debug\net10.0\two.exe
+C:\Advent\2015\two\bin\Debug\net10.0\two.deps.json
+C:\Advent\2015\two\bin\Debug\net10.0\two.runtimeconfig.json
+C:\Advent\2015\two\bin\Debug\net10.0\two.dll
+C:\Advent\2015\two\bin\Debug\net10.0\two.pdb
+C:\Advent\2015\two\obj\Debug\net10.0\two.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\two\obj\Debug\net10.0\two.AssemblyInfoInputs.cache
+C:\Advent\2015\two\obj\Debug\net10.0\two.AssemblyInfo.cs
+C:\Advent\2015\two\obj\Debug\net10.0\two.csproj.CoreCompileInputs.cache
+C:\Advent\2015\two\obj\Debug\net10.0\two.dll
+C:\Advent\2015\two\obj\Debug\net10.0\refint\two.dll
+C:\Advent\2015\two\obj\Debug\net10.0\two.pdb
+C:\Advent\2015\two\obj\Debug\net10.0\two.genruntimeconfig.cache
+C:\Advent\2015\two\obj\Debug\net10.0\ref\two.dll

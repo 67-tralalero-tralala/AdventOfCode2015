@@ -1,0 +1,14 @@
+C:\Advent\2015\eleven\bin\Debug\net10.0\eleven.exe
+C:\Advent\2015\eleven\bin\Debug\net10.0\eleven.deps.json
+C:\Advent\2015\eleven\bin\Debug\net10.0\eleven.runtimeconfig.json
+C:\Advent\2015\eleven\bin\Debug\net10.0\eleven.dll
+C:\Advent\2015\eleven\bin\Debug\net10.0\eleven.pdb
+C:\Advent\2015\eleven\obj\Debug\net10.0\eleven.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\eleven\obj\Debug\net10.0\eleven.AssemblyInfoInputs.cache
+C:\Advent\2015\eleven\obj\Debug\net10.0\eleven.AssemblyInfo.cs
+C:\Advent\2015\eleven\obj\Debug\net10.0\eleven.csproj.CoreCompileInputs.cache
+C:\Advent\2015\eleven\obj\Debug\net10.0\eleven.dll
+C:\Advent\2015\eleven\obj\Debug\net10.0\refint\eleven.dll
+C:\Advent\2015\eleven\obj\Debug\net10.0\eleven.pdb
+C:\Advent\2015\eleven\obj\Debug\net10.0\eleven.genruntimeconfig.cache
+C:\Advent\2015\eleven\obj\Debug\net10.0\ref\eleven.dll

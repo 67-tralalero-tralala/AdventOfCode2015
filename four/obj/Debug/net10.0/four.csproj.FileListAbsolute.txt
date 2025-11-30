@@ -1,0 +1,14 @@
+C:\Advent\2015\four\bin\Debug\net10.0\four.exe
+C:\Advent\2015\four\bin\Debug\net10.0\four.deps.json
+C:\Advent\2015\four\bin\Debug\net10.0\four.runtimeconfig.json
+C:\Advent\2015\four\bin\Debug\net10.0\four.dll
+C:\Advent\2015\four\bin\Debug\net10.0\four.pdb
+C:\Advent\2015\four\obj\Debug\net10.0\four.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\four\obj\Debug\net10.0\four.AssemblyInfoInputs.cache
+C:\Advent\2015\four\obj\Debug\net10.0\four.AssemblyInfo.cs
+C:\Advent\2015\four\obj\Debug\net10.0\four.csproj.CoreCompileInputs.cache
+C:\Advent\2015\four\obj\Debug\net10.0\four.dll
+C:\Advent\2015\four\obj\Debug\net10.0\refint\four.dll
+C:\Advent\2015\four\obj\Debug\net10.0\four.pdb
+C:\Advent\2015\four\obj\Debug\net10.0\four.genruntimeconfig.cache
+C:\Advent\2015\four\obj\Debug\net10.0\ref\four.dll

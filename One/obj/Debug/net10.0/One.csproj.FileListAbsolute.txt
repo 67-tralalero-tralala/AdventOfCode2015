@@ -1,0 +1,14 @@
+C:\Advent\2015\One\bin\Debug\net10.0\One.exe
+C:\Advent\2015\One\bin\Debug\net10.0\One.deps.json
+C:\Advent\2015\One\bin\Debug\net10.0\One.runtimeconfig.json
+C:\Advent\2015\One\bin\Debug\net10.0\One.dll
+C:\Advent\2015\One\bin\Debug\net10.0\One.pdb
+C:\Advent\2015\One\obj\Debug\net10.0\One.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\One\obj\Debug\net10.0\One.AssemblyInfoInputs.cache
+C:\Advent\2015\One\obj\Debug\net10.0\One.AssemblyInfo.cs
+C:\Advent\2015\One\obj\Debug\net10.0\One.csproj.CoreCompileInputs.cache
+C:\Advent\2015\One\obj\Debug\net10.0\One.dll
+C:\Advent\2015\One\obj\Debug\net10.0\refint\One.dll
+C:\Advent\2015\One\obj\Debug\net10.0\One.pdb
+C:\Advent\2015\One\obj\Debug\net10.0\One.genruntimeconfig.cache
+C:\Advent\2015\One\obj\Debug\net10.0\ref\One.dll

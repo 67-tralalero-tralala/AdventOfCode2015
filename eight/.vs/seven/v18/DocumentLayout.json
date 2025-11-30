@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Advent\\2015\\seven\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|c:\\advent\\2015\\seven\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|c:\\advent\\2015\\seven\\operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|solutionrelative:operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|c:\\advent\\2015\\seven\\operation.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|solutionrelative:operation.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|c:\\advent\\2015\\seven\\input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|solutionrelative:input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|c:\\advent\\2015\\seven\\wire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7B5636D-5F6E-4806-816B-75156AAF722E}|seven.csproj|solutionrelative:wire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Advent\\2015\\seven\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Advent\\2015\\seven\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAJkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:34:12.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Operator.cs",
+              "DocumentMoniker": "C:\\Advent\\2015\\seven\\Operator.cs",
+              "RelativeDocumentMoniker": "Operator.cs",
+              "ToolTip": "C:\\Advent\\2015\\seven\\Operator.cs",
+              "RelativeToolTip": "Operator.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:48:02.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Wire.cs",
+              "DocumentMoniker": "C:\\Advent\\2015\\seven\\Wire.cs",
+              "RelativeDocumentMoniker": "Wire.cs",
+              "ToolTip": "C:\\Advent\\2015\\seven\\Wire.cs",
+              "RelativeToolTip": "Wire.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:42:43.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Operation.txt",
+              "DocumentMoniker": "C:\\Advent\\2015\\seven\\Operation.txt",
+              "RelativeDocumentMoniker": "Operation.txt",
+              "ToolTip": "C:\\Advent\\2015\\seven\\Operation.txt",
+              "RelativeToolTip": "Operation.txt",
+              "ViewState": "AgIAADsBAAAAAAAAAAAmwFIBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-28T00:28:08.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Input.cs",
+              "DocumentMoniker": "C:\\Advent\\2015\\seven\\Input.cs",
+              "RelativeDocumentMoniker": "Input.cs",
+              "ToolTip": "C:\\Advent\\2015\\seven\\Input.cs",
+              "RelativeToolTip": "Input.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:27:52.357Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

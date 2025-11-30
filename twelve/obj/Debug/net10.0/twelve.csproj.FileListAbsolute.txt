@@ -1,0 +1,14 @@
+C:\Advent\2015\twelve\bin\Debug\net10.0\twelve.exe
+C:\Advent\2015\twelve\bin\Debug\net10.0\twelve.deps.json
+C:\Advent\2015\twelve\bin\Debug\net10.0\twelve.runtimeconfig.json
+C:\Advent\2015\twelve\bin\Debug\net10.0\twelve.dll
+C:\Advent\2015\twelve\bin\Debug\net10.0\twelve.pdb
+C:\Advent\2015\twelve\obj\Debug\net10.0\twelve.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\twelve\obj\Debug\net10.0\twelve.AssemblyInfoInputs.cache
+C:\Advent\2015\twelve\obj\Debug\net10.0\twelve.AssemblyInfo.cs
+C:\Advent\2015\twelve\obj\Debug\net10.0\twelve.csproj.CoreCompileInputs.cache
+C:\Advent\2015\twelve\obj\Debug\net10.0\twelve.dll
+C:\Advent\2015\twelve\obj\Debug\net10.0\refint\twelve.dll
+C:\Advent\2015\twelve\obj\Debug\net10.0\twelve.pdb
+C:\Advent\2015\twelve\obj\Debug\net10.0\twelve.genruntimeconfig.cache
+C:\Advent\2015\twelve\obj\Debug\net10.0\ref\twelve.dll

@@ -1,0 +1,14 @@
+C:\Advent\2015\five\bin\Debug\net10.0\five.exe
+C:\Advent\2015\five\bin\Debug\net10.0\five.deps.json
+C:\Advent\2015\five\bin\Debug\net10.0\five.runtimeconfig.json
+C:\Advent\2015\five\bin\Debug\net10.0\five.dll
+C:\Advent\2015\five\bin\Debug\net10.0\five.pdb
+C:\Advent\2015\five\obj\Debug\net10.0\five.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\five\obj\Debug\net10.0\five.AssemblyInfoInputs.cache
+C:\Advent\2015\five\obj\Debug\net10.0\five.AssemblyInfo.cs
+C:\Advent\2015\five\obj\Debug\net10.0\five.csproj.CoreCompileInputs.cache
+C:\Advent\2015\five\obj\Debug\net10.0\five.dll
+C:\Advent\2015\five\obj\Debug\net10.0\refint\five.dll
+C:\Advent\2015\five\obj\Debug\net10.0\five.pdb
+C:\Advent\2015\five\obj\Debug\net10.0\five.genruntimeconfig.cache
+C:\Advent\2015\five\obj\Debug\net10.0\ref\five.dll

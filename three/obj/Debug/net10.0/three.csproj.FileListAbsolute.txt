@@ -1,0 +1,14 @@
+C:\Advent\2015\three\bin\Debug\net10.0\three.exe
+C:\Advent\2015\three\bin\Debug\net10.0\three.deps.json
+C:\Advent\2015\three\bin\Debug\net10.0\three.runtimeconfig.json
+C:\Advent\2015\three\bin\Debug\net10.0\three.dll
+C:\Advent\2015\three\bin\Debug\net10.0\three.pdb
+C:\Advent\2015\three\obj\Debug\net10.0\three.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\three\obj\Debug\net10.0\three.AssemblyInfoInputs.cache
+C:\Advent\2015\three\obj\Debug\net10.0\three.AssemblyInfo.cs
+C:\Advent\2015\three\obj\Debug\net10.0\three.csproj.CoreCompileInputs.cache
+C:\Advent\2015\three\obj\Debug\net10.0\three.dll
+C:\Advent\2015\three\obj\Debug\net10.0\refint\three.dll
+C:\Advent\2015\three\obj\Debug\net10.0\three.pdb
+C:\Advent\2015\three\obj\Debug\net10.0\three.genruntimeconfig.cache
+C:\Advent\2015\three\obj\Debug\net10.0\ref\three.dll

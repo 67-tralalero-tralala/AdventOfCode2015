@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Advent\\2015\\six\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89491AB1-BDDD-2754-3777-98DE9A06C5DD}|six.csproj|c:\\advent\\2015\\six\\lights.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{89491AB1-BDDD-2754-3777-98DE9A06C5DD}|six.csproj|solutionrelative:lights.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89491AB1-BDDD-2754-3777-98DE9A06C5DD}|six.csproj|c:\\advent\\2015\\six\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89491AB1-BDDD-2754-3777-98DE9A06C5DD}|six.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89491AB1-BDDD-2754-3777-98DE9A06C5DD}|six.csproj|c:\\advent\\2015\\six\\input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89491AB1-BDDD-2754-3777-98DE9A06C5DD}|six.csproj|solutionrelative:input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 134,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lights.txt",
+              "DocumentMoniker": "C:\\Advent\\2015\\six\\Lights.txt",
+              "RelativeDocumentMoniker": "Lights.txt",
+              "ToolTip": "C:\\Advent\\2015\\six\\Lights.txt",
+              "RelativeToolTip": "Lights.txt",
+              "ViewState": "AgIAACYBAAAAAAAAAAAmwCsBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-27T22:04:54.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Input.cs",
+              "DocumentMoniker": "C:\\Advent\\2015\\six\\Input.cs",
+              "RelativeDocumentMoniker": "Input.cs",
+              "ToolTip": "C:\\Advent\\2015\\six\\Input.cs",
+              "RelativeToolTip": "Input.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:04:07.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Advent\\2015\\six\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Advent\\2015\\six\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwFQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T21:17:58.509Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

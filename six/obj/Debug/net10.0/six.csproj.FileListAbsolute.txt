@@ -1,0 +1,14 @@
+C:\Advent\2015\six\bin\Debug\net10.0\six.exe
+C:\Advent\2015\six\bin\Debug\net10.0\six.deps.json
+C:\Advent\2015\six\bin\Debug\net10.0\six.runtimeconfig.json
+C:\Advent\2015\six\bin\Debug\net10.0\six.dll
+C:\Advent\2015\six\bin\Debug\net10.0\six.pdb
+C:\Advent\2015\six\obj\Debug\net10.0\six.GeneratedMSBuildEditorConfig.editorconfig
+C:\Advent\2015\six\obj\Debug\net10.0\six.AssemblyInfoInputs.cache
+C:\Advent\2015\six\obj\Debug\net10.0\six.AssemblyInfo.cs
+C:\Advent\2015\six\obj\Debug\net10.0\six.csproj.CoreCompileInputs.cache
+C:\Advent\2015\six\obj\Debug\net10.0\six.dll
+C:\Advent\2015\six\obj\Debug\net10.0\refint\six.dll
+C:\Advent\2015\six\obj\Debug\net10.0\six.pdb
+C:\Advent\2015\six\obj\Debug\net10.0\six.genruntimeconfig.cache
+C:\Advent\2015\six\obj\Debug\net10.0\ref\six.dll
